@@ -1,6 +1,6 @@
 # MODT-TOPC-7754HXES-RGBControl
 适用于佳乐TOPC-7745HXES主板
-RGB控制器
+RGB控制器 有开机自启 启动自动恢复上次设置
 <img width="2560" height="1536" alt="星夜" src="https://github.com/user-attachments/assets/1a90f8b9-c839-4148-9bf7-5cda751bf49a" />
 <img width="2560" height="1536" alt="双色波浪" src="https://github.com/user-attachments/assets/bb597e61-0ad7-49f5-b0de-2cd5c4675ff5" />
 <img width="2560" height="1536" alt="跑马灯" src="https://github.com/user-attachments/assets/e94cba22-2c8e-4561-b44f-a4407380950a" />

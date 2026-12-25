@@ -1,2 +1,3 @@
 # MODT-TOPC-7754HXES-RGBControl
 适用于佳乐TOPC-7745HXES主板
+RGB控制器
